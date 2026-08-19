@@ -1,0 +1,28 @@
+# dependências
+node_modules/
+
+# build
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# testes
+coverage/
+
+# ambiente
+.env
+.env.local
+.env*.local
+
+# editor / SO
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Next.js gera este arquivo a cada build
+next-env.d.ts

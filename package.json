@@ -1,0 +1,12 @@
+{
+  "name": "fodinha",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel --filter web --filter server run dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:server": "pnpm --filter server start:dev",
+    "build": "pnpm --filter server build && pnpm --filter web build",
+    "test": "pnpm --filter server test:engine && pnpm --filter web test",
+    "infra": "docker compose up -d"
+  }
+}
